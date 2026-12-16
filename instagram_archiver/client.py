@@ -148,7 +148,7 @@ class InstagramClient:
             self,
             variables: Mapping[str, Any],
             *,
-            cast_to: type[T],  # ruff:ignore[unused-method-parameter]
+            cast_to: type[T],  # ruff:ignore[unused-method-argument]
             doc_id: str = '9806959572732215') -> T | None:
         """
         Make a GraphQL query.
@@ -216,7 +216,7 @@ class InstagramClient:
             self,
             url: str,
             *,
-            cast_to: type[T],  # ruff:ignore[unused-method-parameter]
+            cast_to: type[T],  # ruff:ignore[unused-method-argument]
             headers: Mapping[str, str] | None = None,
             params: Mapping[str, str] | None = None) -> T:
         """
@@ -280,9 +280,9 @@ class InstagramClient:
         """Close the underlying session."""
         await self.session.close()
 
-    def is_saved(  # ruff: ignore[unused-self]
+    def is_saved(  # ruff: ignore[no-self-use]
             self,
-            url: str  # ruff: ignore[unused-method-parameter]
+            url: str  # ruff: ignore[unused-method-argument]
     ) -> bool:  # pragma: no cover
         """
         Check if a URL is already saved.
