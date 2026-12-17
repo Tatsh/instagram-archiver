@@ -81,6 +81,7 @@ modindex
 monkeypatch
 myproject
 mypy
+mypyc
 namedtuples
 niquests
 noone
